@@ -50,9 +50,9 @@
   },
   "homepage": "https://github.com/Krister-Johansson/gqlPrune#readme",
   "dependencies": {
-    "@inquirer/checkbox": "^5.2.1",
-    "@inquirer/confirm": "^6.1.1",
-    "@inquirer/input": "^5.1.2",
+    "@inquirer/checkbox": "^6.0.0",
+    "@inquirer/confirm": "^7.0.0",
+    "@inquirer/input": "^6.0.0",
     "graphql": "^17.0.1",
     "js-yaml": "^5.1.0",
     "kleur": "^4.1.5",
